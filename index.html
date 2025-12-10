@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Frinds Kasher</title>
+</head>
+<body>
+        <!-- <button id="scroll"><a href=""><img src="scroll.png" alt=""></a></button> -->
+    <div id="ahd">
+        <header>
+            <h1 id="title1">Friends Gaming</h1>
+            <!-- <img id="imge" src="logo.png" alt=""> -->
+        </header>
+        <div id="form">
+        <input onkeyup="total()" type="number" id="numberdevice" name="number device" placeholder="رقم الجهاز">
+        <br>
+        <br>
+        <input onkeyup="total()" type="text" id="start" name="start hour" placeholder="بداية الوقت">
+        <input onkeyup="total()"  type="text" id="end"   name="end hour" placeholder="نهاية الوقت">
+        <br>
+        <small id="hourtime"><h2></h2></small>
+        <br>
+        <input onkeyup="total()" type="text" id="water" name="price water" placeholder="المياه">
+        <input onkeyup="total()" type="text" id="drink" name="price drink" placeholder="  المشروبات الغازية والعصائر">
+        <input onkeyup="total()" type="text" id="ships" name="price ships" placeholder="الشبسي">
+        <input onkeyup="total()" type="text" id="sweets" name="price sweets" placeholder="الحلويات">
+        <br>
+        <small id="pricetotal"><h2></h2></small>
+        <br>
+        <button id="btn1">اضافة </button>
+        </div>
+    </div>
+   
+
+             <div id="table1">
+
+                <table  width="100%" >
+                    <tr>
+                        <td>الرقم</td>
+                        <td>رقم الجهاز</td>
+                        <td>بداية الوقت</td>
+                        <td>نهاية الوقت</td>
+                        <td>المياه</td>
+                        <td> المشروبات</td>
+                        <td> الحلويات</td>
+                        <td>الشبسي </td>
+                        <td class="totalheader" style=" background-color:rgba(255, 0, 0, 0.321);">الحساب</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                   <tbody id="tbody">
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td>0</td>  
+                        <td>1</td>
+                        <td>1</td>
+                        <td>2</td>
+                        <td style="background-color: red;">5</td> 
+                        <td><button id="update">التعديل</button></td>
+                        <td><button id="delete">الحذف</button></td>
+                    </tr> -->
+                </tbody> 
+            </table>
+        </div> 
+        <div class="result">
+            <p id="result"></p>
+        </div>
+
+                <footer id="footer">
+                    <h2>Eng: Ahd al halabi(Front End Ui Developer) </h2>
+                    <a href="mailto:ahdalhalabi7@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    <h2>mobile number : 01093143764</h2>                    
+                </footer>
+
+
+<script src="index.js"></script>
+</body>
+</html>
